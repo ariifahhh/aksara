@@ -6,3 +6,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+# Base model awam (Qwen) - muat turun daripada HF, jangan commit
+artifacts/qwen2.5-1.5b-instruct/
